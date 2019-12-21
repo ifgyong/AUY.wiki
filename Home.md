@@ -1,1 +1,1 @@
-Welcome to the AUY wiki!
+## [AUY使用帮助](https://github.com/ifgyong/AUY/wiki/AUY%E4%BD%BF%E7%94%A8%E5%B8%AE%E5%8A%A9)
